@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Array of Objects Example</h2>
+<p id="output"></p>
+<script>
+    let students = [
+        { id: 1, name: "Jimin", age: 18 },
+        { id: 2, name: "Jin", age: 19 },
+        { id: 3, name: "Yoongi", age: 20 }
+    ];
+    let result = "";
+    for (let i = 0; i < students.length; i++) {
+        result += "ID: " + students[i].id +
+                  ", Name: " + students[i].name +
+                  ", Age: " + students[i].age + "<br>";
+    }
+    document.getElementById("output").innerHTML = result;
+</script>
+</body>
+</html>

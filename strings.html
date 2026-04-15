@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Javascripts Strings Example</title>
+        </title>
+    </head>
+    <body>
+        <h1>Javascript String Methods</h1>
+        <p id="output"></p>
+        <script>
+            let str1= "Hello World";
+            let str2= 'Hello World';
+            let str3= `Hello World`;
+            let result="";
+            result+= "Double Quotes:" + str1 + "<br>";
+            result+= "Single Quotes:" + str2 + "<br>";
+            result+= "Backticks:" + str3 + "<br><br>";
+            let name= "John";
+            let message= `Hello + ${name}`;
+            result+= "Interpolation using backticks:" + message +"<br>";
+            let multiline= `This is line 1
+            This is line 2
+            This is line 3`;
+            result+= "multi-line string:<br>" + multiline + "<br><br>";
+            document.getElementById("output").innerHTML=result;
+        </script>
+    </body>
+</html>

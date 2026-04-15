@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Javascript Objects Example</h2>
+        <p id="output"></p>
+        <script>
+            let result="";
+            let person1= {
+                name: "Jimin",
+                age:32
+            };
+            result+= "Literals:"+ person1.name+ "<br>";
+            let person2=new Object();
+            person2.name="Jungkook";
+            result+= "new Object():"+ person2.name+ "<br>";
+            function Person(name) {
+                this.name=name;
+            }
+            let person3= new Person("Namjoon");
+            result+= "Constructor:" + person3.name;
+            document.getElementById("output").innerHTML= result;
+        </script>
+    </body>
+</html>

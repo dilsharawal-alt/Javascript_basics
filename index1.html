@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events example</title>
+    <script>
+        function showMessage() {
+            alert("Button clicked!");
+        }
+        function changeColor() {
+            document.getElementById("box").style.backgroundColor= "yellow";
+        }
+        function resetColor() {
+            document.getElementById("box").style.backgroundColor= "lightcoral";
+        }
+        function displayText() {
+            let text= document.getElementById("inputBox").value;
+            document.getElementById("output").innerHTML= text;
+        }
+    </script>
+</head>
+<body>
+    <h1>Javascript Events</h1>
+    <button onclick="showMessage()">Click Me</button>
+    <br><br>
+    <div id="box" 
+    style="width: 200px; height: 100px; background-color: lightcoral; " onmouseover="changeColor()" onmouseout="resetColor()">Hover over me</div>
+    <br><br>
+    <input type="text" id="inputBox" onkeyup="displayText()" placeholder="Type something">
+    <p id="output"></p>
+</body>
+</html>

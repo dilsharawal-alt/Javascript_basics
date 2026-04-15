@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Confirm and Prompt Example</title>
+</head>
+<body>
+<h2>Confirm and Prompt Demo</h2>
+<p id="result"></p>
+<script>
+    let userChoice = confirm("Do you want to continue?");
+    let message = "";
+    if (userChoice == true) {
+        message += "User chose OK.<br>";
+        let name = prompt("Enter your name:");
+        if (name != null && name != "") {
+            message += "Hello, " + name + "! Welcome!";
+        } else {
+            message += "You did not enter your name.";
+        }
+    } else {
+        message += "User chose Cancel.";
+    }
+    document.getElementById("result").innerHTML = message;
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <script>
+        function validateForm() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let age = document.getElementById("age").value;
+            let message = "";
+            if (name == "") {
+                message += "Name is required.<br>";
+            }
+            if (email == "") {
+                message += "Email is required.<br>";
+            } else if (!email.includes("@") || !email.includes(".")) {
+                message += "Enter a valid email.<br>";
+            }
+            if (age == "") {
+                message += "Age is required.<br>";
+            } else if (age < 1 || age > 120) {
+                message += "Age must be between 1 and 120.<br>";
+            }
+            if (message == "") {
+                document.getElementById("result").innerHTML = "Form submitted successfully!";
+            } else {
+                document.getElementById("result").innerHTML = message;
+            }
+            return false; // prevent form submission
+        }
+    </script>
+</head>
+<body>
+<h2>Form Validation Example</h2>
+<form onsubmit="return validateForm()">
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    Age: <input type="number" id="age"><br><br>
+    <button type="submit">Submit</button>
+</form>
+<p id="result" style="color:red;"></p>
+</body>
+</html>
